@@ -14,8 +14,8 @@ public:
         if  (head==NULL){return NULL;}
         ListNode* temp = head;
         
-       int n=1;
-        while(head->next!=NULL){
+       int n=0;
+        while(head!=NULL){
             n++;
             head = head->next;
         }
